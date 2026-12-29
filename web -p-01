@@ -1,0 +1,184 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>College Time Table</title>
+
+<style>
+body {
+    background-color: lightblue;
+    font-family: Arial;
+    text-align: center;
+}
+
+h1 {
+    background-color: purple;
+    color: white;
+    font-size: 35px;
+    padding: 20px;
+}
+
+h2 {
+    color: darkblue;
+    font-size: 28px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th {
+    background-color: darkblue;
+    color: white;
+    padding: 12px;
+    font-size: 16px;
+}
+
+td {
+    border: 2px solid black;
+    padding: 12px;
+    font-weight: bold;
+}
+
+.break {
+    background-color: yellow;
+    color: red;
+}
+
+.lunch {
+    background-color: lightgreen;
+    color: darkgreen;
+}
+
+.power {
+    background-color: orange;
+}
+
+.vac {
+    background-color: violet;
+    color: white;
+}
+</style>
+</head>
+
+<body>
+
+<h1>SASURIE COLLEGE OF ARTS AND SCIENCE</h1>
+
+<h2>VIJAYAMANGALAM, TIRUPPUR</h2>
+
+<h2>DEPARTMENT OF INFORMATION TECHNOLOGY</h2>
+
+<h2>B.Sc IT - SECOND YEAR</h2>
+
+<h2>CLASS TIME TABLE</h2>
+
+<table border="2">
+
+<tr>
+<th>PERIOD</th>
+<th>TIME</th>
+<th>MONDAY</th>
+<th>TUESDAY</th>
+<th>WEDNESDAY</th>
+<th>THURSDAY</th>
+<th>FRIDAY</th>
+</tr>
+
+<tr>
+<td>1st Hour</td>
+<td>9:00-9:45</td>
+<td>Java</td>
+<td>DBMS</td>
+<td>HTML</td>
+<td>English</td>
+<td>Java</td>
+</tr>
+
+<tr>
+<td>2nd Hour</td>
+<td>9:45-10:30</td>
+<td>DBMS</td>
+<td>Java</td>
+<td>English</td>
+<td>HTML</td>
+<td>Tamil</td>
+</tr>
+
+<tr class="break">
+<td colspan="7">BREAK 10:30-10:45</td>
+</tr>
+
+<tr>
+<td>3rd Hour</td>
+<td>10:45-11:30</td>
+<td>HTML</td>
+<td>English</td>
+<td>Java</td>
+<td>DBMS</td>
+<td>HTML</td>
+</tr>
+
+<tr>
+<td>4th Hour</td>
+<td>11:30-12:15</td>
+<td>English</td>
+<td>HTML</td>
+<td>DBMS</td>
+<td>Java</td>
+<td>DBMS</td>
+</tr>
+
+<tr class="lunch">
+<td colspan="7">LUNCH 12:15-1:15</td>
+</tr>
+
+<tr>
+<td>5th Hour</td>
+<td>1:15-2:00</td>
+<td>Java</td>
+<td>DBMS</td>
+<td>HTML</td>
+<td>Tamil</td>
+<td>English</td>
+</tr>
+
+<tr class="power">
+<td colspan="7">POWER NAP 2:00-2:15</td>
+</tr>
+
+<tr>
+<td>6th Hour</td>
+<td>2:15-3:00</td>
+<td>DBMS</td>
+<td>HTML</td>
+<td>Java</td>
+<td>English</td>
+<td>Java</td>
+</tr>
+
+<tr class="break">
+<td colspan="7">BREAK 3:00-3:15</td>
+</tr>
+
+<tr class="vac">
+<td colspan="7">VAC 3:15-4:00</td>
+</tr>
+
+</table>
+
+<br><br>
+
+<h2>COLLEGE ADDRESS</h2>
+
+<p>
+Sasurie College of Arts and Science,<br>
+Vijayamangalam,<br>
+Tiruppur District,<br>
+Tamil Nadu, India.
+</p>
+
+</body>
+</html>
